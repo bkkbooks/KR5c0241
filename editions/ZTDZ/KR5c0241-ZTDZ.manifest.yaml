@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0241/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0241/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 神仙服食靈草菖蒲丸方傳
+  date: '2015-08-29 00:54:53.764207'
+  source:
+    repository: kanripo
+    path: KR5c0241
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0241_000-ZTDZ.yaml, hash: 'sha256:bbd2b2a0c20cf9903099a92fda5f155e8de267335defbd5eb2a654ccb5f8c560'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0241_000-ZTDZ.markers.yaml, hash: 'sha256:c4b4c553c3228d96c661dd84d7667071e44e1d66773a986586f426be5220de07'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0241_SJB_000-180502c
+    span:
+    - body
+    - 0
+    - 1511
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:1be0d7cc6e34c567c75d44554eff40e4ee2f42aaea07849ed1d996853012e9f7
